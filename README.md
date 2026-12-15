@@ -219,7 +219,7 @@ libvlc-go is part of the libVLC Discord Community [server](https://discord.gg/3h
 ## References
 
 For more information see the
-[libVLC](https://www.videolan.org/developers/vlc/doc/doxygen/html/group__libvlc.html) documentation.
+[libVLC](https://videolan.videolan.me/vlc/master/group__libvlc.html) documentation.
 
 ## License
 
